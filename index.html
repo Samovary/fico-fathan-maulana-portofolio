@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fico's Portfolio | SMK Cyber Media</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-[#FCF8F1] text-[#3E2723]">
+
+    <nav class="sticky top-0 z-50 bg-[#3E2723] p-4 text-[#FBC02D] shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-xl font-extrabold tracking-tighter">FICO.MAULANA</h1>
+            <div class="space-x-6 hidden md:flex font-medium">
+                <a href="#home" class="hover:text-white transition">Intro</a>
+                <a href="#skills" class="hover:text-white transition">Skills</a>
+                <a href="#blog" class="hover:text-white transition">Blog</a>
+                <a href="#projects" class="hover:text-white transition">Projects</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-[80vh] flex items-center justify-center bg-[#F5EEDC]">
+        <div class="text-center px-6">
+            <div class="mb-6 inline-block p-1 border-4 border-[#FBC02D] rounded-2xl">
+                <div class="w-28 h-28 bg-[#3E2723] rounded-xl flex items-center justify-center text-white text-3xl font-bold">FF</div>
+            </div>
+            <h2 class="text-4xl md:text-5xl font-extrabold text-[#3E2723] mb-4 uppercase">Yo, I'm Fico!</h2>
+            <p class="text-lg text-[#5D4037] max-w-xl mx-auto leading-relaxed">
+                Baru lulus dari <span class="bg-[#FBC02D] px-1 font-bold">SMK Cyber Media</span>. Portofolio ini aku buat buat nunjukin kalau anak IT nggak cuma pusing di server, tapi juga bisa bikin sesuatu yang estetik. Enjoy my work!
+            </p>
+            <div class="mt-8 space-x-4">
+                <a href="#projects" class="bg-[#3E2723] text-white px-6 py-3 rounded-lg font-bold hover:bg-[#5D4037] transition inline-block">Cek Project</a>
+                <a href="#blog" class="border-2 border-[#3E2723] px-6 py-[10px] rounded-lg font-bold hover:bg-[#3E2723] hover:text-white transition inline-block">Baca Blog</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 bg-[#3E2723]">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-2xl font-bold text-[#FBC02D] mb-12 uppercase tracking-widest">Main Arsenal ⚡</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="bg-[#FBC02D] text-[#3E2723] px-6 py-2 rounded-full font-bold shadow-lg">CISCO</span>
+                <span class="bg-[#FBC02D] text-[#3E2723] px-6 py-2 rounded-full font-bold shadow-lg">MIKROTIK</span>
+                <span class="bg-[#FBC02D] text-[#3E2723] px-6 py-2 rounded-full font-bold shadow-lg">DEBIAN</span>
+                <span class="bg-[#FBC02D] text-[#3E2723] px-6 py-2 rounded-full font-bold shadow-lg">HTML</span>
+                <span class="bg-[#FBC02D] text-[#3E2723] px-6 py-2 rounded-full font-bold shadow-lg">PYTHON</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-black text-[#3E2723] mb-10">Personal Diary 📓</h2>
+            <div class="grid md:grid-cols-2 gap-10">
+                <article class="group cursor-pointer">
+                    <p class="text-sm font-bold text-[#FBC02D]">Tech Journey</p>
+                    <h3 class="text-xl font-bold group-hover:underline">Lika-liku Belajar Jaringan di SMK</h3>
+                    <p class="text-gray-500 mt-2">Cerita seru pas lagi troubleshooting topologi yang ribet tapi seru...</p>
+                </article>
+                <article class="group cursor-pointer">
+                    <p class="text-sm font-bold text-[#FBC02D]">Coding Fun</p>
+                    <h3 class="text-xl font-bold group-hover:underline">Python: Dari Hello World ke Logika Ribet</h3>
+                    <p class="text-gray-500 mt-2">Gimana Python ngerubah cara pandang aku soal automasi tugas sekolah.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 bg-[#F5EEDC]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-black text-[#3E2723] mb-12 text-center underline decoration-[#FBC02D] decoration-4">What I've Built 🏗️</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-2xl border-b-8 border-[#3E2723] hover:-translate-y-2 transition">
+                    <h3 class="font-black text-xl mb-2 text-[#3E2723]">Website Kasir</h3>
+                    <p class="text-gray-600 text-sm">Sistem manajemen transaksi simpel yang udah terintegrasi database.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border-b-8 border-[#FBC02D] hover:-translate-y-2 transition">
+                    <h3 class="font-black text-xl mb-2 text-[#3E2723]">Maintenance Jaringan</h3>
+                    <p class="text-gray-600 text-sm">Optimasi dan perawatan infrastruktur LAN biar koneksi anti-lemot.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border-b-8 border-[#3E2723] hover:-translate-y-2 transition">
+                    <h3 class="font-black text-xl mb-2 text-[#3E2723]">Konfigurasi Cisco</h3>
+                    <p class="text-gray-500 text-sm text-sm">Setup Router & Switch menggunakan VLAN dan routing dinamis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#3E2723] py-12 text-center">
+        <p class="text-[#FBC02D] font-bold">Fico Fathan Maulana • Cyber Media '26</p>
+        <p class="text-gray-400 text-xs mt-2 uppercase tracking-widest">Build with Brown & Yellow Vibes</p>
+    </footer>
+
+</body>
+</html>
